@@ -25,8 +25,9 @@
 
 - Accepte toutes versions de Minecraft (1.0 > 1.17) (Forge, Fabric etc).
 
-- 
-
+---
+**<p align="center">Documentation.</p>**
+- Télécharger le code source et installer les modules. (https://discord.gg/X54Qb9em9Y)
 ---
 
 
