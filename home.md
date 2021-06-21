@@ -23,6 +23,10 @@
 
 - Authentification Microsoft (en développement).
 
+- Accepte toutes versions de Minecraft (1.0 > 1.17) (Forge, Fabric etc).
+
+- 
+
 ---
 
 
