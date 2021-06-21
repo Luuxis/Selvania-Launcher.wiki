@@ -30,9 +30,9 @@
 
 - [Télécharger le code source et installer les modules.](https://github.com/luuxis/Arche-Launcher/wiki/T%C3%A9l%C3%A9charger-le-code-source-et-installer-les-modules.)
 
-- [Mise en place du serveur web.](https://discord.gg/X54Qb9em9Y)
+- [Mise en place du serveur web.](https://github.com/luuxis/Arche-Launcher/wiki/Mise-en-place-du-serveur-web.)
 
-- [Construire l'application (build).](https://discord.gg/X54Qb9em9Y)
+- [Construire l'application (build).](https://github.com/luuxis/Arche-Launcher/wiki/Construire-l'application-(build).)
 
 ---
 
