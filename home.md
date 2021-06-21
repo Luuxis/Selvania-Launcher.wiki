@@ -7,8 +7,21 @@
 
 ---
 
-**Fonctionnalité du launcher.**
+**<p align="center">Fonctionnalité du launcher.</p>**
 
+- Mise à jour automatique.
+
+- Maintenance launcher.
+
+- Maintenance message custom.
+
+- Statut serveur complet.
+
+- Authentification mojang.
+
+- Authentification crack.
+
+- Authentification Microsoft (en développement).
 
 ---
 
