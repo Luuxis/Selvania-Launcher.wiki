@@ -27,7 +27,7 @@
 
 ---
 **<p align="center">Documentation.</p>**
-- Télécharger le code source et installer les modules. (https://discord.gg/X54Qb9em9Y)
+- [Télécharger le code source et installer les modules](https://discord.gg/X54Qb9em9Y)
 ---
 
 
