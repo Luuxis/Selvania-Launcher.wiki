@@ -41,7 +41,3 @@
 ---
 
 
-[releases]: https://github.com/luuxis/Arche-Launcher/releases 'releases'
-[build]: https://github.com/luuxis/Arche-Launcher/releases 'build'
-
-
