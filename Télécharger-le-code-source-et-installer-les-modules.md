@@ -31,6 +31,6 @@ npm start
 
 - Votre launcher devrait démarrer une fois cela terminé.
 
-![img5](https://craftdium.ml/res/github/img/img5.png)
+![img5](https://luuxis.legtux.org/res/github/img/img5.png)
 
 ---
