@@ -1,7 +1,7 @@
 
 
 
-<p align="center"><img src="https://raw.githubusercontent.com/luuxis/Arche-Launcher/master/app/assets/images/icon/icon.png" width="65%" height="65%" alt="Arche"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/luuxis/Uzurion-Launcher/master/app/assets/images/icon/icon.png" width="65%" height="65%" alt="Arche"></p>
 
 <h1 align="center">Arche Launcher</h1>
 
@@ -23,16 +23,16 @@
 
 - Authentification Microsoft (en développement).
 
-- Accepte toutes versions de Minecraft (1.0 > 1.17) (Forge, Fabric etc).
+- Accepte toutes versions de Minecraft 1.0 > 1.17 (Forge, Fabric etc).
 
 ---
 **<p align="center">Documentation.</p>**
 
-- [Télécharger le code source et installer les modules.](https://github.com/luuxis/Arche-Launcher/wiki/T%C3%A9l%C3%A9charger-le-code-source-et-installer-les-modules)
+- [Télécharger le code source et installer les modules.](https://github.com/luuxis/Uzurion-Launcher/wiki/T%C3%A9l%C3%A9charger-le-code-source-et-installer-les-modules)
 
-- [Mise en place du serveur web.](https://github.com/luuxis/Arche-Launcher/wiki/Mise-en-place-du-serveur-web)
+- [Mise en place du serveur web.](https://github.com/luuxis/Uzurion-Launcher/wiki/Mise-en-place-du-serveur-web)
 
-- [Construire l'application (build).](https://github.com/luuxis/Arche-Launcher/wiki/Construire-l'application-(build))
+- [Construire l'application (build).](https://github.com/luuxis/Uzurion-Launcher/wiki/Construire-l'application-(build))
 
 ---
 
